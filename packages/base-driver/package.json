@@ -63,7 +63,7 @@
     "lodash": "4.17.21",
     "lru-cache": "10.2.2",
     "method-override": "3.0.0",
-    "morgan": "1.10.0",
+    "morgan": "1.11.0",
     "path-to-regexp": "6.2.2",
     "serve-favicon": "2.5.0",
     "source-map-support": "0.5.21",
